@@ -1,0 +1,1 @@
+# fitness-manager-releases
